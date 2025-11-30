@@ -1,0 +1,15 @@
+[
+    {
+        "customer": "dfc",
+        "product": "ffhh",
+        "item_type": "Mixed",
+        "product_price_usd": 1.0,
+        "shipping_price_usd": 1.0,
+        "service_fee_usd": 8.0,
+        "customs_fee_usd": 0.18,
+        "vat_usd": 0.19,
+        "total_cost_usd": 10.37,
+        "total_cost_zmw": 279.96,
+        "timestamp": "Sun Nov 30 21:28:40 2025"
+    }
+]
